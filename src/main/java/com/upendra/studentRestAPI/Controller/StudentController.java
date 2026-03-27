@@ -15,15 +15,12 @@ import java.util.List;
 public class StudentController {
     @Autowired
     StudentRepository repo;
-    //Get all the students
-    // localhost:8080/student
-    // @GetMapping("/students") we can use this type
+
     @GetMapping("/all")
     public List<Student> getAllStudents(){
         List<Student>students=repo.findAll();
         return students;
     }
-    // localhost:8080/students/1
 
    //    @GetMapping("students/{id}")
     @GetMapping("/get/{id}")
@@ -61,19 +58,5 @@ public void removeStudent(@PathVariable int id){
 
 
 }
-//URL
-//Get all>
-//Get/students/all
-//
-//Get by id>
-//Get/students/get/101
-//
-//add
-//Post/students/add
-//
-//update>
-//Putt/students/updste/1
-//
-//Delete>
-//Delete/students/delete/1
+
 
